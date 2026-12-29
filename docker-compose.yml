@@ -1,6 +1,6 @@
 services:
   airvault:
-    image: ghcr.io/wizier/airvault:latest
+    image: ghcr.io/benbrummitt/airvault:latest
     container_name: airvault
     restart: unless-stopped
 

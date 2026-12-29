@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.7.3 - 2026-12-29
+
+### New Features
+
+- A warning on the devices page when another service holds the mDNS port and Wi-Fi devices can't be found
+
+### Improved
+
+- netmuxd v0.4.4
+- CI checks run on self-hosted runners
+
 ## v0.7.2 - 2026-12-08
 
 ### Improved
